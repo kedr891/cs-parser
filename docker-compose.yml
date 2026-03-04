@@ -137,7 +137,7 @@ services:
       - cs2_network
   kafka:
     container_name: cs2_kafka
-    image: confluentinc/cp-kafka:8.1.1
+    image: confluentinc/cp-kafka:8.2.0
     environment:
       KAFKA_PROCESS_ROLES: "broker,controller"
       KAFKA_NODE_ID: 1
@@ -164,7 +164,7 @@ services:
   # Kafka Topics Initializer
   kafka-init:
     container_name: cs2_kafka_init
-    image: confluentinc/cp-kafka:8.1.1
+    image: confluentinc/cp-kafka:8.2.0
     depends_on:
       kafka:
         condition: service_healthy
